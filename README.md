@@ -2,7 +2,7 @@
 
 <img src="./output/pic/cover.jpg" width="300" style="float: left; margin-right: 15px;" />
 
-[![Model](https://img.shields.io/badge/Model-TransUNet-green.svg)](https://lora-alliance.org/)
+[![Model](https://img.shields.io/badge/Model-TransUNet-green.svg)](https://github.com/Beckschen/TransUNet)
 
 [![DOI](https://img.shields.io/badge/License-MIT-yellow.svg)](https://www.mit.edu/)
 
